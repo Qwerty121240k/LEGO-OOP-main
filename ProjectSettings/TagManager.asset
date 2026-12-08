@@ -3,7 +3,14 @@
 --- !u!78 &1
 TagManager:
   serializedVersion: 2
-  tags: []
+  tags:
+  - Projectile
+  - TutorialRequirement
+  - Face
+  - LeftHand
+  - RightHand
+  - DropZone
+  - Enemy
   layers:
   - Default
   - TransparentFX
@@ -13,12 +20,12 @@ TagManager:
   - UI
   - 
   - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
+  - Enemy
+  - Player
+  - Hazard
+  - Environment
+  - ConnectivityReceptor
+  - ConnectivityConnector
   - 
   - 
   - 
