@@ -244,8 +244,7 @@ MonoBehaviour:
     - m_PrefabParent: {fileID: 5952549877573738461, guid: 64d1d089ce11e4eadaa32af6d2e3d1fd,
         type: 3}
       m_FutureReference: {fileID: -8841937286169209548}
-    - m_PrefabParent: {fileID: 5963510644016963638, guid: 64d1d089ce11e4eadaa32af6d2e3d1fd,
-        type: 3}
+    - m_PrefabParent: {fileID: 0}
       m_FutureReference: {fileID: 1299283094207979911}
 --- !u!114 &1299283094207979911
 MonoBehaviour:

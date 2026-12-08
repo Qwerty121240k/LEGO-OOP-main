@@ -1,20 +1,5 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!114 &-4238694715358649980
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 65e1fec86be44c61881dbc60a0ea2c02, type: 3}
-  m_Name: 'Paragraph 3, Criterion 1, 1: Elevator (GameObject)'
-  m_EditorClassIdentifier: 
-  m_ReferenceHolder: {fileID: 0}
-  m_Criterion: {fileID: 5918031322241129070}
-  m_ReferenceName: '1: Elevator (GameObject)'
 --- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -140,7 +125,7 @@ MonoBehaviour:
         - Type:
             m_TypeName: Unity.LEGO.Tutorials.ElevatorPrefabCriterion, Unity.LEGO.Tutorials,
               Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
-          Criterion: {fileID: 5918031322241129070}
+          Criterion: {fileID: 0}
       m_MaskingSettings:
         m_MaskingEnabled: 0
         m_UnmaskedViews: []
@@ -248,4 +233,4 @@ MonoBehaviour:
   isTesting: 0
   m_PrefabParent: {fileID: 5952549877573738461, guid: 498488446aa4c453ebfad8a187f1299a,
     type: 3}
-  m_FutureReference: {fileID: -4238694715358649980}
+  m_FutureReference: {fileID: 0}
