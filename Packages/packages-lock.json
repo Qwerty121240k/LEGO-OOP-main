@@ -154,7 +154,7 @@
       "dependencies": {
         "com.unity.render-pipelines.universal": "12.1.2"
       },
-      "hash": "271526bce2b29891c0397297bc524a2000d0f134"
+      "hash": "c8e1e0d8d014fa3d9dd53ff56e683ac38ab61f95"
     },
     "com.unity.lego.modelimporter": {
       "version": "https://github.com/ESCG-Lewes/com.unity.lego.modelimporter.git",
